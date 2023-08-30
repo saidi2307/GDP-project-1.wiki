@@ -6,4 +6,6 @@ GitHub Username: SuchiVin
 Github Link : https://github.com/suchiVin
 Strengths and interests in learning new technology , AI , mobile application development : Having 6years of work experience in mainframe application programming and have good communication skills. 
 
-
+GitHub Username : yogesh-naidu
+GitHub Link : https://github.com/yogesh-naidu
+Strengths and Interests in computing : I have great knowledge in C Programming. And I learnt some Web Development technologies during graduation program. I have so much interest in learning java.
