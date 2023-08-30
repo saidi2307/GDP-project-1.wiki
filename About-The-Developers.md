@@ -9,3 +9,7 @@ Strengths and interests in learning new technology , AI , mobile application dev
 GitHub Username : yogesh-naidu
 GitHub Link : https://github.com/yogesh-naidu
 Strengths and Interests in computing : I have great knowledge in C Programming. And I learnt some Web Development technologies during graduation program. I have so much interest in learning java.
+
+GitHub Username : Nishanth630383 <br>
+GitHub Link : https://github.com/Nishanth630383 <br>
+Strengths and interests :My strength in front-end web development and I am interested to study android development.
