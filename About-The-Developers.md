@@ -4,7 +4,6 @@ Strengths and interests in computing : Had an experience of 1.7 years experience
 
 GitHub Username: SuchiVin
 Github Link : https://github.com/suchiVin
-
 Strengths and interests in learning new technology , AI , mobile application development : Having 6years of work experience in mainframe application programming and have good communication skills. 
 
 
