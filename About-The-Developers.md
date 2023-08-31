@@ -13,3 +13,8 @@ Strengths and Interests in computing : I have great knowledge in C Programming. 
 GitHub Username : Nishanth630383 <br>
 GitHub Link : https://github.com/Nishanth630383 <br>
 Strengths and interests :My strength in front-end web development and I am interested to study android development.
+
+
+GitHub Username :kommineni469
+GitHub Link : https://github.com/kommineni469
+Strengths and interests :My strength is in UI development and I am interested to study web development through the project.
