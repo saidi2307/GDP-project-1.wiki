@@ -20,6 +20,5 @@ GitHub Link : https://github.com/kommineni469 <br>
 Strengths and interests :My strength is in UI development and I am interested to study web development through the project.
 
 GitHub Username :sumanthreddy76
-
 GitHub Link : https://github.com/sumanthreddy76
 Strengths and interests : My strength is in MySql and interested in data engineering roles or related to it.
