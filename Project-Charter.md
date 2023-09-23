@@ -1,6 +1,6 @@
 There are a lot of problems with the Wholesale System web tool as a whole. These problems affect both users and administrators. These problems include problems with registering and logging in as a user, problems with managing user profiles, problems with managing carts, problems with tracking orders and paying for them, and delays in live customer help. On the administrative side, there are problems with the login process, inefficient inventory management, problems with managing stock information, slow order processing, inaccurate profit calculations, and slow chat and customer service features on the administrative side.
 
-## **Motivation for Solving the Problem:**
+**Motivation for Solving the Problem:**
 
 Solving these issues is crucial for improving the client's workflow and ensuring a seamless experience for both users and administrators. Addressing these inefficiencies will result in:
 
