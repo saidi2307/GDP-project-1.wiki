@@ -8,4 +8,7 @@ Project Charter Page wiki : https://github.com/saidi2307/GDP-project-1/wiki/Proj
 
 Use cases Page wiki : https://github.com/saidi2307/GDP-project-1/wiki/Use-Cases
 
+List of Proposed Prototypes wiki: https://github.com/saidi2307/GDP-project-1/wiki/List-of-Proposed-Prototypes
+
+
 
