@@ -3,3 +3,5 @@ About the developers wiki page :https://github.com/saidi2307/GDP-project-1/wiki/
 Problem statement of the project wiki https://github.com/saidi2307/GDP-project-1/wiki/problem-statement
 
 Functional requirements List wiki : https://github.com/saidi2307/GDP-project-1/wiki/Functional-Requirements-List
+
+Project Charter Page wiki : https://github.com/saidi2307/GDP-project-1/wiki/Project-Charter
