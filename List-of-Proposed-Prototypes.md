@@ -1,4 +1,4 @@
-** Proposed list of prototypes that will be provided by the end of this semester for the Wholesale System web application: **
+**Proposed list of prototypes that will be provided by the end of this semester for the Wholesale System web application**
 
 1.User Registration Prototype:
 
