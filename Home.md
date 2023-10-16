@@ -4,6 +4,8 @@ Problem statement of the project wiki https://github.com/saidi2307/GDP-project-1
 
 Functional requirements List wiki : https://github.com/saidi2307/GDP-project-1/wiki/Functional-Requirements-List
 
+Non-Functional Requirements Wiki : https://github.com/saidi2307/GDP-project-1/wiki/Non%E2%80%90Functional-Requirements
+
 Project Charter Page wiki : https://github.com/saidi2307/GDP-project-1/wiki/Project-Charter
 
 Use cases Page wiki : https://github.com/saidi2307/GDP-project-1/wiki/Use-Cases
