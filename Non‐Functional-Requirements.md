@@ -1,6 +1,6 @@
-Certainly, here are the non-functional requirements for the Wholesale System Web application in markdown format:
+Certainly, here are the non-functional requirements for the Wholesale System Web application
 
-Performance:
+## **Performance**:
 
 **Responsiveness**: The system should respond to user interactions within 1-2 seconds for optimal user experience.<br>
 **Scalability**: The application should be scalable to handle increased loads during peak usage times.<br>
@@ -19,7 +19,7 @@ Performance:
 **User-Friendly Interface**: The user interface should be intuitive and easy to use, with clear navigation and accessibility features.<br>
 **Mobile Responsiveness**: The application should be responsive and usable on various devices, including mobile phones and tablets.<br>
 
-Scalability:<br>
+**Scalability**:<br>
 **Horizontal Scalability**: The system should support horizontal scaling to accommodate a growing user base and increased product catalog.<br>
 
 **Code Documentation**: Code should be well-documented to facilitate understanding and maintenance by developers.<br>
