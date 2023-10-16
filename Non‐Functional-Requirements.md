@@ -1,6 +1,7 @@
+                                                      ## **Non-Functional Requirements**
 Certainly, here are the non-functional requirements for the Wholesale System Web application
 
-## **Performance**:
+**Performance**:
 
 **Responsiveness**: The system should respond to user interactions within 1-2 seconds for optimal user experience.<br>
 **Scalability**: The application should be scalable to handle increased loads during peak usage times.<br>
