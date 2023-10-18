@@ -1,4 +1,4 @@
-                                                      ** Non-Functional Requirements**
+                                                      **Non-Functional Requirements**
 Certainly, here are the non-functional requirements for the Wholesale System Web application
 
 **Performance**:
