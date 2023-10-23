@@ -29,7 +29,8 @@ Summary of Data to Store:
 	Timestamp
 ER Diagram:
 
-![ER diagram wholesale systems ](https://github.com/saidi2307/GDP-project-1/assets/123125640/0bf14d27-d9e9-4224-a36e-1abf3457adec)
+
+![ER diagram wholesale systems](https://github.com/saidi2307/GDP-project-1/assets/123044340/6f293476-1de2-4512-b275-ee133b88b689)
 
 
  
