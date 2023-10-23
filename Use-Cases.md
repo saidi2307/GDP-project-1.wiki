@@ -43,6 +43,7 @@
        - The system validates and updates the user's profile data.
    - Output: User's profile information is updated.
 
+
 ### Use Case 6: Live Chat for Customer Support
 
    - Goal: A user requires real-time customer support through live chat.
@@ -87,3 +88,37 @@
       - The system generates profit reports.
    - Output: Admin receives profit reports for analysis.
 
+### Use Case 11: Cart Mnagement
+
+   - User Input: User interacts with the shopping cart interface.
+
+   - System Actions:
+
+   - View Cart Contents:
+
+      - The system provides an option for users to view the contents of their shopping cart.
+      - It displays the items, quantities, prices, and subtotal in a user-friendly manner.
+   - Add Items to Cart:
+
+      - When the user selects a product to purchase, the system allows them to specify the quantity.
+      - The system updates the shopping cart with the selected items and quantities.
+   - Remove Items from Cart:
+
+      - The user has the option to remove items from their cart.
+      -The system updates the cart to reflect the removal of items.
+   - Update Item Quantities:
+
+      - Users can modify the quantity of items in their cart.
+      - The system recalculates the subtotal and updates the cart accordingly.
+   - Calculate Total Price:
+
+      - The system automatically calculates the total price of the items in the cart based on quantities and prices.
+   - Proceed to Checkout:
+
+      - When the user is ready to make a purchase, they can initiate the checkout process.
+      - The system prompts the user for payment and shipping details.
+   - Empty Cart:
+
+      - Users have the option to clear their entire shopping cart.
+      - The system removes all items from the cart upon user confirmation.
+Output: The user can effectively manage the items in their shopping cart, review the contents, update quantities, calculate the total price, and proceed to checkout for a seamless shopping experience. The system ensures that the user's cart accurately reflects their intended purchases.
