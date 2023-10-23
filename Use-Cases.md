@@ -88,7 +88,7 @@
       - The system generates profit reports.
    - Output: Admin receives profit reports for analysis.
 
-### Use Case 11: Cart Mnagement
+### Use Case 11: Cart Management
 
    - User Input: User interacts with the shopping cart interface.
 
