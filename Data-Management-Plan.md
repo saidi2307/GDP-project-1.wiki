@@ -31,9 +31,6 @@ ER Diagram:
 
 
 ![ER diagram wholesale systems](https://github.com/saidi2307/GDP-project-1/assets/123044340/f616fb72-6565-42af-b938-7544ff7a9781)
-
-
-
  
 Initial Data Security Plans:
 	Access Restriction: Implement role-based access control to ensure that only authorized users can access certain parts of the system. Admins have access to inventory management and active orders, while customers can manage their profile and place orders.
