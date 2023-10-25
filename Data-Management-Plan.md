@@ -30,7 +30,8 @@ Summary of Data to Store:
 ER Diagram:
 
 
-![ER diagram wholesale systems](https://github.com/saidi2307/GDP-project-1/assets/123044340/407c9ff4-3a05-4a47-bd58-75b0a82f4590)
+![ER diagram wholesale systems](https://github.com/saidi2307/GDP-project-1/assets/123044340/f616fb72-6565-42af-b938-7544ff7a9781)
+
 
 
  
