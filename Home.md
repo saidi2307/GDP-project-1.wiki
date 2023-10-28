@@ -14,6 +14,8 @@ Use cases Page wiki : https://github.com/saidi2307/GDP-project-1/wiki/Use-Cases
 
 List of Proposed Prototypes wiki: https://github.com/saidi2307/GDP-project-1/wiki/List-of-Proposed-Prototypes
 
+List of Proposed Prototypes Iteration 2 wiki: https://github.com/saidi2307/GDP-project-1/wiki/List-of-Proposed-Prototypes-Iteration-2
+
 Data Management Plan Wiki : https://github.com/saidi2307/GDP-project-1/wiki/Data-Management-Plan
 
 
