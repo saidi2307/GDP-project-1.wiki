@@ -66,6 +66,9 @@
 17. Order History:
     - Customers MUST have access to their order history, including details of past purchases.
 
+18. Bulk Order Management:
+    - The system should support bulk orders, allowing customers to purchase items in large quantities or as part of a bulk order program. This includes volume discounts and special pricing.
+
 **Admin Functional Requirements:**
 
 1. Admin Authentication:
