@@ -48,3 +48,6 @@
 10. Bulk Order Management:
    - taking off the discount from the total price if the user buys items in bulk quantity
 
+11. Customer Profile Management:
+   - Storing default address and making customer able to update his mobile number, first name, last name and more details.
+
