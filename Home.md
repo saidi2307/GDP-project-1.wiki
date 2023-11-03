@@ -18,5 +18,23 @@ List of Proposed Prototypes Iteration 2 wiki: https://github.com/saidi2307/GDP-p
 
 Data Management Plan Wiki : https://github.com/saidi2307/GDP-project-1/wiki/Data-Management-Plan
 
+Use Cases (Iteration 2) :https://github.com/saidi2307/GDP-project-1/wiki/Use-Cases-(Iteration-2)
+
+Data Management Plan (Iteration 2) :https://github.com/saidi2307/GDP-project-1/wiki/Data-Management-Plan-(Iteration-2)
+
+Problem Statement (Draft 2) : https://github.com/saidi2307/GDP-project-1/wiki/Problem-Statement-(Draft-2)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
