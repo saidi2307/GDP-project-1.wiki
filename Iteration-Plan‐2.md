@@ -1,6 +1,13 @@
-# Iteration Plan - Week [Current Week Number]
+# Iteration Plan - Week 2
 
 ## Current Iteration Tasks
+- Implement "Remember Me" option in the login UI.
+- Design and integrate user profile management screens, including the ability to upload profile pictures.
+- Create UI for the homepage displaying product categories.
+- Develop product listing UI with images, descriptions, and prices.
+- Design and implement the shopping cart UI with add/remove functionality.
+- Develop UI for the checkout process, showing order summaries.
+Implement secure password reset functionality.
 
 ### Saidi Reddy
 - **Task 1:** Implement "Remember Me" during login.
