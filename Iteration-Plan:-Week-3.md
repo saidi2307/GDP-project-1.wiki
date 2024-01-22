@@ -1,7 +1,7 @@
 # Iteration Plan - Week 3
 
 ## Completed Tasks Review
-### Not Completed:
+### What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
 
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
@@ -16,7 +16,7 @@
 | Sucharitha    | Task 9: Develop order management features.            | 60%                       | Core functionality implemented, enhancements ongoing.|
 | Sucharitha    | Task 10: Implement search functionality.              | -                         | Initial stages, development in progress.          |
 
-### Move to Current Plan:
+### Which tasks from the previous iteration plan will you move to this current plan?
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**               |
 |---------------|--------------------------------------------------------|----------------------------------------------------|
 | Saidi Reddy   | Task 1: Implement "Remember Me" during login.        | Continue testing and finalize documentation.       |
@@ -30,7 +30,7 @@
 | Sucharitha    | Task 9: Develop order management features.            | Continue enhancements and finalize features.      |
 | Sucharitha    | Task 10: Implement search functionality.              | Continue development and aim for completion.      |
 
-## Verification and Demonstration
+## A concrete plan for demonstrating that every task has been completed.
 - Task 1: Demonstrate "Remember Me" during login.
 - Task 2: Review and verify user profile management.
 - Task 3: Demonstrate the homepage UI.
