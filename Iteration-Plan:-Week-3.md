@@ -30,7 +30,7 @@
 | Sucharitha    | Task 9: Develop order management features.            | Continue enhancements and finalize features.      |
 | Sucharitha    | Task 10: Implement search functionality.              | Continue development and aim for completion.      |
 
-## A concrete plan for demonstrating that every task has been completed.
+## A concrete plan for verification and demonstrating that every task has been completed.
 - Task 1: Demonstrate "Remember Me" during login.
 - Task 2: Review and verify user profile management.
 - Task 3: Demonstrate the homepage UI.
