@@ -5,15 +5,7 @@
 
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
-| Nishanth      | Task 2: Design and implement user profile management.| 50%                       | Ongoing work, additional features need to be added.|
-| Sumanth       | Task 3: Create UI for the homepage.                   | 60%                       | UI enhancements and responsiveness adjustments.   |
-| Sumanth       | Task 4: Implement product listings UI.                | 80%                       | Some features pending, final polishing needed.    |
-| Yogesh        | Task 5: Build shopping cart functionality.            | 60%                       | Additional testing and bug fixing required.       |
-| Yogesh        | Task 6: Develop UI for the checkout process.          | -                         | Initial stages, development in progress.          |
-| Bharath       | Task 7: Implement payment processing.                 | 50%                       | Initial implementation, more work needed.         |
 | Bharath       | Task 8: Set up live chat for customer support.         | -                         | Not started.                                       |
-| Sucharitha    | Task 9: Develop order management features.            | 60%                       | Core functionality implemented, enhancements ongoing.|
-| Sucharitha    | Task 10: Implement search functionality.              | -                         | Initial stages, development in progress.          |
 
 ### Which tasks from the previous iteration plan will you move to this current plan?
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**               |
