@@ -27,15 +27,13 @@
 | Admin Homepage                                        | Sumanth Reddy     |
 
 ## A concrete plan for verification and demonstrating that every task has been completed.
-- Task 1: Demonstrate "Remember Me" during login.
-- Task 2: Review and verify user profile management.
-- Task 3: Demonstrate the homepage UI.
-- Task 4: Verify product listings UI.
-- Task 5: Demonstrate shopping cart functionality.
-- Task 6: Review checkout process UI.
-- Task 7: Demonstrate payment processing.
-- Task 8: Verify live chat functionality.
-- Task 9: Demonstrate order management features.
-- Task 10: Verify search functionality.
+1.	Login for shop owner/admin
+2.	Update in stock items/add new items into inventory by admin
+3.	Maintain the details of stock like their id, name, quantity.
+4.	View active orders in admin account
+5.	Profit calculation for a month.
+6.	Admin side customer support/chat functionality 
+7.	Admin homepage
+
 
 
