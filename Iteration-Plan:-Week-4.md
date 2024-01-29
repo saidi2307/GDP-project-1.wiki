@@ -5,7 +5,6 @@
 
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
-
 | Nishanth      | Task 2: Design and implement user profile management.| 50%                       | Ongoing work, additional features need to be added.|
 | Sumanth       | Task 3: Create UI for the homepage.                   | 60%                       | UI enhancements and responsiveness adjustments.   |
 | Sumanth       | Task 4: Implement product listings UI.                | 80%                       | Some features pending, final polishing needed.    |
