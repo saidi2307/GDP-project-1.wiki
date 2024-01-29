@@ -5,7 +5,7 @@
 
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
-| Bharath       | Task 8: Set up live chat for customer support.         | -                         | Not started.                                       |
+| Bharath       | Task 8: Set up live chat for customer support.         | 30%                         | Using different type of questions                                       |
 
 ### Which tasks from the previous iteration plan will you move to this current plan?
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**               |
