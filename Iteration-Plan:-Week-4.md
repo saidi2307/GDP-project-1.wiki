@@ -10,16 +10,8 @@
 ### Which tasks from the previous iteration plan will you move to this current plan?
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**               |
 |---------------|--------------------------------------------------------|----------------------------------------------------|
-| Saidi Reddy   | Task 1: Implement "Remember Me" during login.        | Continue testing and finalize documentation.       |
-| Nishanth      | Task 2: Design and implement user profile management.| Ongoing work, continue and complete the task.       |
-| Sumanth       | Task 3: Create UI for the homepage.                   | Continue UI enhancements and responsiveness work. |
-| Sumanth       | Task 4: Implement product listings UI.                | Complete pending features and final polishing.     |
-| Yogesh        | Task 5: Build shopping cart functionality.            | Conduct additional testing and address any bugs.   |
-| Yogesh        | Task 6: Develop UI for the checkout process.          | Continue development and reach completion.         |
-| Bharath       | Task 7: Implement payment processing.                 | Continue implementation, aim for completion.      |
 | Bharath       | Task 8: Set up live chat for customer support.         | Initiate setup and make progress.                  |
-| Sucharitha    | Task 9: Develop order management features.            | Continue enhancements and finalize features.      |
-| Sucharitha    | Task 10: Implement search functionality.              | Continue development and aim for completion.      |
+
 
 ## An assignment of tasks to each group member
 ## A concrete plan for verification and demonstrating that every task has been completed.
