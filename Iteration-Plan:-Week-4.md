@@ -16,6 +16,16 @@
 
 
 ## An assignment of tasks to each group member
+| Task                                                   | Assigned To       |
+|--------------------------------------------------------|-------------------|
+| Login for Shop Owner/Admin                             | Saidi Reddy       |
+| Update In-Stock Items/Add New Items into Inventory     | Nishanth Raju     |
+| Maintain the Details of Stock (ID, Name, Quantity)     | Sumanth Reddy     |
+| View Active Orders in Admin Account                    | Sucharitha        |
+| Profit Calculation for a Month                          | Saidi Reddy       |
+| Admin Side Customer Support/Chat Functionality         | Nishanth Raju     |
+| Admin Homepage                                        | Sumanth Reddy     |
+
 ## A concrete plan for verification and demonstrating that every task has been completed.
 - Task 1: Demonstrate "Remember Me" during login.
 - Task 2: Review and verify user profile management.
