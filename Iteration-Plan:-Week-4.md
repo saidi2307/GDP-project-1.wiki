@@ -6,11 +6,13 @@
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
 | Bharath       | Task 8: Set up live chat for customer support.         | 30%                         | Using different type of questions                                       |
+| Yogesh        | Task 7: Implement payment processing.                 | 50%                       | Initial implementation, more work needed.         |
 
 ### Which tasks from the previous iteration plan will you move to this current plan?
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**               |
 |---------------|--------------------------------------------------------|----------------------------------------------------|
 | Bharath       | Task 8: Set up live chat for customer support.         | Initiate setup and make progress.                  |
+| Yogesh        | Task 7: Implement payment processing.                 | Initial implementation, more work needed.         |
 
 
 ## An assignment of tasks to each group member
