@@ -4,16 +4,13 @@
 
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
-| Bharath       | Task 8: Set up live chat for customer support.         | 30%                         | Using different type of questions                                       |
-| Yogesh        | Task 7: Implement payment processing.                 | 50%                       | Initial implementation, more work needed.         |
-| Saidi Reddy   | Task 1: Login for Shop Owner/Admin                    |  70%                      | some integration of firebase is pending
-|
-| Nishanth Raju  | Task 2: Update In-Stock Items/Add New Items into Inventory |60%                   |  updating the database as it needed         
-| 
-| Sumanth Reddy  | Task 3: Maintain the Details of Stock (ID, Name, Quantity)  | 60%                 | processing the details of stock 
-|
-| Sucharitha     | Task 4: View Active Orders in Admin Account                 |  70%                | maintaining the details of active orders
-|
+| Bharath       | Task 8: Set up live chat for customer support.         | 30%                       | Using different type of questions                   |
+| Yogesh        | Task 7: Implement payment processing.                 | 50%                       | Initial implementation, more work needed.          |
+| Saidi Reddy   | Task 1: Login for Shop Owner/Admin                    | 70%                       | Some integration of Firebase is pending.           |
+| Nishanth Raju | Task 2: Update In-Stock Items/Add New Items into Inventory | 60%                   | Updating the database is needed.                   |
+| Sumanth Reddy  | Task 3: Maintain the Details of Stock (ID, Name, Quantity) | 60%                  | Processing the details of stock is ongoing.        |
+| Sucharitha     | Task 4: View Active Orders in Admin Account                 | 70%                 | Maintaining the details of active orders.          |
+
 
 ### Which tasks from the previous iteration plan will you move to this current plan?
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**               |
