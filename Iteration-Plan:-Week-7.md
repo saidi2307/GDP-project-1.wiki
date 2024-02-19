@@ -25,8 +25,8 @@
 
 | **Task**                                          | **Assigned To** | **Verification Steps**                                                                                                                      |
 |---------------------------------------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| connecting to social media accounts                         | Saidi Reddy     | - Ensure successful authentication.<br/>- Validate against a sample set of credentials.                                                    |
-| Update In-Stock Items/Add New Items into Inventory | Nishanth Raju   | - Confirm addition/updating of items in the inventory.<br/>- Verify changes reflect in the database.<br/>- Check error handling.              |
+| connecting to social media accounts                         | Saidi Reddy     | - redirecting to media accounts onclicking logos.                                                 |
+| work on products in user login                          | Nishanth Raju   | - Confirm addition/updating of items in the inventory.<br/>- Verify changes reflect in the database.<br/>- Check error handling.              |
 | Maintain the Details of Stock (ID, Name, Quantity) | Sumanth Reddy    | - Validate accurate storage and retrieval of stock details.<br/>- Verify database entries.<br/>- Ensure consistency between frontend and backend. |
 | View Active Orders in Admin Account                | Sucharitha      | - Confirm successful viewing of active orders.<br/>- Verify orders displayed match expected results.<br/>- Check accuracy of order status.     |
 | Profit Calculation for a Month                     | Saidi Reddy     | - Ensure accurate profit calculation for a given month.<br/>- Check calculations against known values.<br/>- Consider all relevant data.     |
