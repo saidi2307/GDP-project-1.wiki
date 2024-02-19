@@ -4,15 +4,10 @@
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
 | Bharath       | Task 8: Set up live chat for customer support.         | 70%                       | Using different types of questions                   |
 
-#### Tasks to Move to Iteration 6:
+#### Tasks to Move to Iteration 7:
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**                   |
 |---------------|--------------------------------------------------------|-------------------------------------------------------|
 | Bharath       | Task 8: Set up live chat for customer support.         | Initiate setup and make progress.                       |
-| Yogesh        | Task 7: Implement payment processing.                 | Initial implementation, more work needed.              |
-| Saidi Reddy   | Task 1: Login for Shop Owner/Admin                    | Some integration of Firebase is pending.               |
-| Nishanth Raju | Task 2: Update In-Stock Items/Add New Items into Inventory | Updating the database as it needed.                |
-| Sumanth Reddy  | Task 3: Maintain the Details of Stock (ID, Name, Quantity) | Processing the details of stock.                  |
-| Sucharitha     | Task 4: View Active Orders in Admin Account                 | Maintaining the details of active orders.          |
 
 ### Iteration 6 Tasks:
 
