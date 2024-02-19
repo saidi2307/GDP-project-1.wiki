@@ -14,22 +14,18 @@
 #### An Assignment of Tasks to Each Group Member:
 | **Task**                                              | **Assigned To**       |
 |--------------------------------------------------------|-----------------------|
-| Login for Shop Owner/Admin                             | Saidi Reddy           |
-| Update In-Stock Items/Add New Items into Inventory     | Nishanth Raju         |
-| Maintain the Details of Stock (ID, Name, Quantity)     | Sumanth Reddy         |
-| View Active Orders in Admin Account                    | Sucharitha            |
-| Profit Calculation for a Month                          | Saidi Reddy           |
-| Admin Side Customer Support/Chat Functionality         | Nishanth Raju         |
-| Admin Homepage                                        | Sumanth Reddy         |
-| New Task: Integrate Customer Feedback System           | Bharath               |
-| New Task: Implement Order Tracking for Customers       | Yogesh                |
+| connecting to social media accounts                    | Saidi Reddy           |
+| work on products in user login                         | Nishanth Raju         |
+| Work on quick links                                    | Sumanth Reddy         |
+| work on cart                                           | Sucharitha            |
+| Work on search functionality                           | Yogesh                |
 
 #### A Concrete Plan for Verification and Demonstrating Completion:
 ### Verification and Demonstration Plan:
 
 | **Task**                                          | **Assigned To** | **Verification Steps**                                                                                                                      |
 |---------------------------------------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| Login for Shop Owner/Admin                         | Saidi Reddy     | - Ensure successful authentication.<br/>- Validate against a sample set of credentials.                                                    |
+| connecting to social media accounts                         | Saidi Reddy     | - Ensure successful authentication.<br/>- Validate against a sample set of credentials.                                                    |
 | Update In-Stock Items/Add New Items into Inventory | Nishanth Raju   | - Confirm addition/updating of items in the inventory.<br/>- Verify changes reflect in the database.<br/>- Check error handling.              |
 | Maintain the Details of Stock (ID, Name, Quantity) | Sumanth Reddy    | - Validate accurate storage and retrieval of stock details.<br/>- Verify database entries.<br/>- Ensure consistency between frontend and backend. |
 | View Active Orders in Admin Account                | Sucharitha      | - Confirm successful viewing of active orders.<br/>- Verify orders displayed match expected results.<br/>- Check accuracy of order status.     |
