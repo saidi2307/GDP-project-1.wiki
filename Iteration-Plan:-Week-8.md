@@ -3,6 +3,8 @@
 | **Student**   | **Task**                                              | **Completion Percentage** | **Reason for Not Completion**                        |
 |---------------|--------------------------------------------------------|---------------------------|----------------------------------------------------|
 | Bharath       | Task 8: Set up live chat for customer support.         | 70%                       | Using different types of questions                   |
+| Saidi Reddy   | Task 1: connecting to social media accounts            | 80%                       | not redirecting to social media
+|
 
 #### Tasks to Move to Iteration 7:
 | **Student**   | **Task**                                              | **Reason for Moving to Current Plan**                   |
