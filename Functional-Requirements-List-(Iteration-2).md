@@ -51,22 +51,14 @@
     - Customers MUST be able to track, cancel, and initiate returns for their orders.
     - The system SHOULD provide a history of past orders for reference.
 
-14. Pickup Order Slot Timings:
-    - The system MUST offer customers the option to select pickup time slots for their orders.
-    - Available pickup slots SHOULD be displayed during the checkout process.
-
-15. Search Functionality:
+14. Search Functionality:
     - The system MUST include a search bar allowing customers to search for products.
     - Product search results SHOULD be displayed in real-time as the user types.
 
-16. Product Filters and Sorting:
-    - The system MUST offer filters and sorting options to refine product search results.
-    - Customers SHOULD be able to sort products by relevance, price, or other relevant criteria.
-
-17. Order History:
+15. Order History:
     - Customers MUST have access to their order history, including details of past purchases.
 
-18. Bulk Order Management:
+16. Bulk Order Management:
     - The system should support bulk orders, allowing customers to purchase items in large quantities or as part of a bulk order program. This includes volume discounts and special pricing.
 
 **Admin Functional Requirements:**
